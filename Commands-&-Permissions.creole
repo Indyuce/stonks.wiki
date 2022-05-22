@@ -6,7 +6,7 @@
 == Admin Commands
 | {{{/stonks}}} | Displays the help page |
 | {{{/stonks reload}}} | Reloads the plugin |
-| {{{/stonks display <add/remove> sign <stock>}}} | Adds or remove a [display sign|https://github.com/le-zoo/stonks/wiki/Displaying-a-stock#using-a-display-sign]] for a specific stock. |
+| {{{/stonks display <add/remove> sign <stock>}}} | Adds or remove a [[display sign|https://github.com/le-zoo/stonks/wiki/Displaying-a-stock#using-a-display-sign]] for a specific stock. |
 | {{{/stonks display map <stock> <timeScale> (player)}}} | More info [[HERE|https://github.com/le-zoo/stonks/wiki/Displaying-a-stock#using-a-display-map]]  |
 | {{{/stonks display add board <stock> <timeScale> <width> <height>}}} | More info [[HERE|https://github.com/le-zoo/stonks/wiki/Displaying-a-stock#using-a-display-board]] |
 | {{{/stonks display remove board}}} | Removes the board you are looking at |
