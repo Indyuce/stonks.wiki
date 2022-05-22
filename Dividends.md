@@ -22,9 +22,9 @@ Here are the placeholders you can use inside of your dividends formula:
 Classic operators can be included in this formula: +, -, *, /.
   
 ## Default dividends 
-Default dividends are the one of new quotations where no custom dividends were specificed. These default dividends can be modified in the main plugin config file using the `default-dividends` config section.
+Default dividends are the one of new stocks where no custom dividends were specificed. These default dividends can be modified in the main plugin config file using the `default-dividends` config section.
 ```
-# The dividends that will be applied to new quotations where no custom dividends was specified.
+# The dividends that will be applied to new stocks where no custom dividends was specified.
 default-dividends:
   formula: "0.1 * {price} * {amount}"
   period: 1
