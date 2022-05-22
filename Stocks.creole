@@ -1,11 +1,12 @@
 Stocks are super important, these are real or virtual companies players can invest money into. Quotations are savd in the {{{quotations.yml}}} config file. Do **NOT** edit the {{{quotation-data.yml}}} config file as it contains temporary plugin data you don't wanna mess with.
 
 == Virtual Stocks
-Virtual stocks are not correlated with any real stock. The price fluctuation of these depends on the offer/demand ratio and is using a math formula involving some randomness that can realistically, yet virtually, recreate a stock price. Unlike other plugins, Stonks has a special mathematical model which recreates real life stock fluctuations.
+Virtual stocks are not correlated with any real stock. The price fluctuation of these depends on the linearly on offer/demand and also with some randomness. Stocks are caracterized by their initialSupply(number of shares created at the beginning) and its total Supply(the shares in circulation). If the initial supply is 1000 shares and you buy 100 shares, the price will go up by 10%. If you short them the price will go by 10%.
+You must be be careful when setting up the inital supply. You must make it big enough so that players can't have a great impact on the price (e.g If a player has 100 you must at least put the initialSupply to 1000 if the price is 10 for each share so that the player will not impact the price by more than 1% by himself.
+The price is calculated as priceMultiplier*totalSupply with the price Multiplier evolving randomly depending on the volatility you want, creating some random fluctuations for the price. A volatility of 1 means that the price can fluctuate by roughly 10% in 1 hour, you can change this value on the {{{stocks.yml}}} file depending on your needs.
 
 === How to setup virtual stocks
-You can change the 
-offer-demand-impact and the volatility in the config.yml. Offer demand impact corresponds to how much the offer and demand are important compared to the random fluctuatons of the price. Volatilty corresponds to how fast the price can change rapidly. Both of these values must be between 0 and 1.
+You can change the default-volatility in the {{{config.yml}}} or make each stock have its custom volatility in the {{{stocks.yml}}} file. 
 
 == How to use real life stocks
 If you don't want to rely on the Stonks virtual stock model you can bind any existing stock to a real life stock market using one of the following public stock API. These will allow you to perform HTTP requests and get the real life price of any quotation. Virtual and real stocks can be bought and traded in exactly the same way from the player point of view.
