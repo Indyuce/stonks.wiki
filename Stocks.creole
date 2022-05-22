@@ -2,11 +2,11 @@ Stocks are super important, these are real or virtual companies players can inve
 
 == Virtual Stocks
 ===What Are Virtual Stocks?
-Virtual stocks are not correlated with any real stock. The price fluctuation of these depends linearly on offer and demand but also with some randomness affecting the price. Stocks are caracterized by their price,initialSupply(number of shares created at the beginning) and their totalSupply(the shares in circulation). If the initial supply is 1000 shares and you buy 100 shares, the price will go up by 10%. If you short them the price will go by 10%.
+Virtual stocks are not correlated with any real stock. The price fluctuation of these depends linearly on offer and demand but also with some randomness affecting the price. Stocks are caracterized by their price,initialSupply(number of shares created at the beginning) and their totalSupply(the shares in circulation). If the initial supply is 1000 shares and you buy 100 shares, the price will go up by 10% and the total supply will go to 1100. If you short them the price will go by 10% and the total supply will go to 900.
 
-You must be be careful when setting up the inital supply. You must make it big enough so that players can't have a great impact on the price (e.g If a player has 100 you must at least put the initialSupply to 1000 if the price is 10 for each share so that the player will not impact the price by more than 1% by himself.
+You must be be careful when setting up the inital supply. You must make it big enough so that players can't have a great impact on the price (e.g If a player has 100 you must at least put the initialSupply to 1000 if the price is 10 for each share so that the player will not impact the price by more than 1% by himself).
 
-The price is calculated as priceMultiplier*totalSupply with the price Multiplier evolving randomly depending on the volatility you want, creating some random fluctuations for the price. A volatility of 1 means that the price can fluctuate by roughly 10% in 1 hour, you can change this value on the {{{stocks.yml}}} file depending on your needs.
+The price is calculated as priceMultiplier*totalSupply with the price Multiplier evolving randomly depending on the volatility you want, thus creating some random fluctuations for the price. A volatility of 1 means that the price can fluctuate by roughly 10% in 1 hour and 0 means it won't randomly fluctuate, you can change this value on the {{{stocks.yml}}} file depending on your needs.
 
 === How to setup virtual Stocks?
 You can change the default-volatility in the {{{config.yml}}} or make each stock have its custom volatility in the {{{stocks.yml}}} file. 
