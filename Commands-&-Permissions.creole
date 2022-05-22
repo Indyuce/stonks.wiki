@@ -1,18 +1,18 @@
 == Player Commands
 | {{{/portfolio}}} | Opens your share portfolio, more info [[HERE|https://github.com/le-zoo/stonks-public/wiki/Share-Menu]] |
-| {{{/quotations}}} | Same command as above. |
+| {{{/stocks}}} | Same command as above. |
 | {{{/redeemdividends}}} | Redeem the dividends from your owned shares. |
 
 == Admin Commands
 | {{{/stonks}}} | Displays the help page |
 | {{{/stonks reload}}} | Reloads the plugin |
-| {{{/stonks display <add/remove> sign <quotation>}}} | Adds or remove a display sign for a specific quotation. |
-| {{{/stonks display add board <quotation> <timeScale> <width> <height>}}} | More info [[HERE|https://github.com/le-zoo/stonks-public/wiki/How-to-display-a-quotation#using-a-display-board]] |
-| {{{/stonks display remove board}}} | Perform the command and hit the board you'd hit to remove. |
-| {{{/stonks quotation create <id> <quotation_name> <initialPrice>}}} | Creates a virtual quotation |
-| {{{/stonks quotation remove <id> }}} | Removes a quotation from the registry |
-| {{{/stonks givemap <quotation> <timeScale> (player)}}} | More info [[HERE|https://github.com/le-zoo/stonks-public/wiki/How-to-display-a-quotation#using-a-display-map]]  |
+| {{{/stonks display <add/remove> sign <stock>}}} | Adds or remove a [display sign|https://github.com/le-zoo/stonks/wiki/Displaying-a-stock#using-a-display-sign]] for a specific stock. |
+| {{{/stonks display map <stock> <timeScale> (player)}}} | More info [[HERE|https://github.com/le-zoo/stonks/wiki/Displaying-a-stock#using-a-display-map]]  |
+| {{{/stonks display add board <stock> <timeScale> <width> <height>}}} | More info [[HERE|https://github.com/le-zoo/stonks/wiki/Displaying-a-stock#using-a-display-board]] |
+| {{{/stonks display remove board}}} | Removes the board you are looking at |
+| {{{/stonks stock create <id> <stock_name> <initialPrice>}}} | Creates a virtual stock |
+| {{{/stonks stock remove <id> }}} | Removes a stock from the registry |
 
 == Permissions
 | {{{stonks.admin}}} | Admin permission |
-| {{{stonks.quotation-list}}} | Required to use {{{/quotations}}} |
+| {{{stonks.stock-list}}} | Required to use {{{/stocks}}} |
