@@ -4,6 +4,22 @@ The main Stonks GUI can be opened using `/portfolio` or `/stocks`. It correspond
 
 This GUI displays the current stock price as well as recent price extrema. By left clicking a specific stock you can open the share menu which will let you buy or short shares. More info [here](https://github.com/le-zoo/stonks-public/wiki/Buying-&-Selling-Shares).
 
+Using an option in the main plugin config file you can have the stock market close during night just like in real life:
+```
+# Time during which the stock market is closed,
+# ie no shares can be bought or closed.
+# Hours must be within 0 and 23
+# Minutes must be within 0 and 59
+close-time:
+  enabled: true
+  from:
+    hour: 22
+    min: 30
+  to:
+    hour: 4
+    min: 0
+```
+
 ## Share Menu
 The share menu is where you can buy or short buy shares. You can also specify the amount of shares you want to buy, the share leverage as well as the price boundaries at which they will automatically close.
 ![share gui](https://user-images.githubusercontent.com/29358517/167372587-1d183310-4187-49df-86b4-bc04b813114f.gif)
