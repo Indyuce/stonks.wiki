@@ -1,4 +1,4 @@
-Stocks are super important, these are real or virtual companies players can invest money into. Quotations are savd in the {{{quotations.yml}}} config file. Do **NOT** edit the {{{quotation-data.yml}}} config file as it contains temporary plugin data you don't wanna mess with.
+Stocks are super important, these //are real or virtual companies players can invest money into. Quotations are savd in the {{{stocks.yml}}} config file. Do **NOT** edit the {{{stock//-data.yml}}} config file as it contains temporary plugin data you don't wanna mess with.
 
 == Virtual Stocks
 ===What Are Virtual Stocks?
@@ -15,6 +15,23 @@ You can change the default-volatility in the {{{config.yml}}} or make each stock
 If you don't want to rely on the Stonks virtual stock model you can bind any existing stock to a real life stock market using one of the following public stock API. These will allow you to perform HTTP requests and get the real life price of any quotation. Virtual and real stocks can be bought and traded in exactly the same way from the player point of view.
 
 Of course this gives a more realistic feeling to your stock market unlike virtual stocks. However, a drawback is that these API calls are limited if you are not willing to spend money in premium API keys. Another drawback is that unlike virtual quotations, players have NO impact whatsoever on the stock price.
+
+===Creating a real stock
+You can either create directly the stock in the yml or first use the command. You then have to change real-stock to true and make sur the id corresponds to a real stock.
+
+```
+#Example for a stock following the price of the Apple company (identifier of Apple is aapl).
+aapl:
+  name: Apple
+  real-stock: true
+  refresh-period: 12
+  dividends:
+    formula: 0.1 * {price} * {amount}
+    period: 1
+    last: 1658324165625
+
+```
+
 
 === Supported stock data APIs
 The numbers given correspond for the free versions
