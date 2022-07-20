@@ -1,6 +1,10 @@
-## Using a display board
-Boards are created using `/stonks display board create <stock_id> <timescale> <width> <height>`. They display the historical stock data corresponding to the timescale value (see below the list of available time scales). These boards are automatically refreshed at the rate of the board-refresh-time provided in the main plugin config file. Using the `MINUTE` time scale you can see virtual stocks evolve and fluctuate in real time for micro trading!\
-![stonks real tiem](https://user-images.githubusercontent.com/29358517/169646952-d7083abc-c878-46c1-be0d-2f5548fcb58d.gif)
+## Creating a display board
+You can create a board by using `/stonks display board create <stock_id> <timescale> <width> <height>`. And by looking at the block that will be the bottom corner of your board.
+![Creation of a board](https://i.imgur.com/otUviFL.gif)
+
+## Using a board
+Display boards display the historical stock data corresponding to the timescale value (see below the list of available time scales). These boards are automatically refreshed at the rate of the board-refresh-time provided in the main plugin config file. Using the `MINUTE` time scale you can see virtual stocks evolve and fluctuate in real time for micro trading!\
+![stonks real time](https://user-images.githubusercontent.com/29358517/169646952-d7083abc-c878-46c1-be0d-2f5548fcb58d.gif)
 
 
 Moreover, you can change the blocks on which the item frames are placed but do it kickly otherwise item frames will behave in a weird manner. Also don't forget to prevent your players from breaking item frames using plugins like WorldGuard. Permanent board data is saved inside of the `boarddata.yml` config file.
