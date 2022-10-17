@@ -21,10 +21,17 @@ You can either create directly the stock in the yml or first use the command. Yo
 
 ```
 #Example for a stock following the price of the Apple company (identifier of Apple is aapl).
+#stock id is apple
 aapl:
+  #The name that will be displayed
   name: Apple
+  #If set to true it will consider the stock as real and will check if it the id (apple)
+  #really corresponds to a real stock
   real-stock: true
+  #The stock price will be refreshed every 12s. The greater the refresh-period,
+  #the more API call you make, make sure it doesn't overpass the API limit.
   refresh-period: 12
+  #Dividends
   dividends:
     formula: 0.1 * {price} * {amount}
     period: 1
