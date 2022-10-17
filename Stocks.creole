@@ -11,7 +11,7 @@ The price is calculated as priceMultiplier*totalSupply with the price Multiplier
 === How to setup virtual Stocks?
 You can change the default-volatility in the {{{config.yml}}} or make each stock have its custom volatility in the {{{stocks.yml}}} file. 
 
-== How to use real life stocks
+== Real life stocks
 If you don't want to rely on the Stonks virtual stock model you can bind any existing stock to a real life stock market using one of the following public stock API. These will allow you to perform HTTP requests and get the real life price of any quotation. Virtual and real stocks can be bought and traded in exactly the same way from the player point of view.
 
 Of course this gives a more realistic feeling to your stock market unlike virtual stocks. However, a drawback is that these API calls are limited if you are not willing to spend money in premium API keys. Another drawback is that unlike virtual quotations, players have NO impact whatsoever on the stock price.
@@ -49,7 +49,7 @@ stock-api:
 ```
 
 == Stock exchange type
-Using the `exchange-type` option you can allow your players to buy and sell shares with real Minecraft items instead of cash.
+Using the ``exchange-type`` option you can allow your players to buy and sell shares with real Minecraft items instead of cash.
 ```
 aapl:
   ...
