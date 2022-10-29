@@ -1,5 +1,8 @@
-Welcome to the stonks wiki!
 ![](https://i.imgur.com/cKU8QHf.png)
+
+***
+**Welcome to the Stonks Wiki!**
+***
 
 If you want a broad overview of the plugin before reading the documentation you can check out this [video](https://www.youtube.com/watch?v=Iem2vuOTrOE&t=524s)
 
